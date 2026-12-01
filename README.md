@@ -1,9 +1,13 @@
 # Predição de Ocupação de Ambientes com Machine Learning
 
-**Projeto avaliativo — Integração de IA com Dados T1 | SCTEC / SENAI-SC** 
-**Autora:** Natali Stoquera 
-**Mentor:** Felipe Rodrigues Souza 
-**Base:** *Occupancy Detection Dataset* (UCI Machine Learning Repository), em versão consolidada disponibilizada para a atividade. 
+**Projeto avaliativo — Integração de IA com Dados T1 | SCTEC / SENAI-SC**  
+
+**Autora:** Natali Stoquera  
+
+**Mentor:** Felipe Rodrigues Souza  
+
+**Base:** *Occupancy Detection Dataset* (UCI Machine Learning Repository), em versão consolidada disponibilizada para a atividade.  
+
 
 ## 1. Apresentação do projeto
 
